@@ -1,0 +1,93 @@
+/* ==========================================================================
+   TEMA PERSONALIZZATO PER OBSIDIAN - BOILERPLATE
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. PALETTE E COLORI GENERALI (Modalità Scura e Chiara)
+   -------------------------------------------------------------------------- */
+
+.theme-dark {
+  /* Sfondi principale e secondari */
+  --background-primary: #006824;
+  --background-primary-alt: #181825;
+  --background-secondary: #11111b;
+  --background-secondary-alt: #0e0e16;
+
+  /* Testo */
+  --text-normal: #cdd6f4;
+  --text-muted: #a6adc8;
+  --text-faint: #6c7086;
+
+  /* Colore d'accento (link, elementi attivi, selezioni) */
+  --accent-h: 267;
+  --accent-s: 84%;
+  --accent-l: 81%;
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --color-accent-hover: hsl(var(--accent-h), var(--accent-s), 88%);
+}
+
+.theme-light {
+  /* Sfondi principale e secondari */
+  --background-primary: #00BF42;
+  --background-primary-alt: #00bf438a;
+  --background-secondary: #00db4d4b;
+  --background-secondary-alt: #dce0e8;
+
+  /* Testo */
+  --text-normal: #000000;
+  --text-muted: #FFE500;
+  --text-faint: #FFE500;
+
+  /* Colore d'accento */
+  --accent-h: 267;
+  --accent-s: 84%;
+  --accent-l: 60%;
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --color-accent-hover: hsl(var(--accent-h), var(--accent-s), 50%);
+}
+
+/* --------------------------------------------------------------------------
+   2. TIPOGRAFIA ED INTELETTURA
+   -------------------------------------------------------------------------- */
+
+body {
+  /* Font dell'interfaccia e del testo */
+  --font-interface: 'Lexend', system-ui, -apple-system, sans-serif;
+  --font-text: 'Lexend', system-ui, -apple-system, sans-serif;
+  --font-monospace: 'Robotto', monospace;
+
+  /* Dimensioni e interlinea */
+  --line-height-normal: 1.6;
+}
+
+/* Personalizzazione Titoli (Heading) */
+.cm-header-1, h1 { color: var(--color-accent); font-weight: 700; }
+.cm-header-2, h2 { color: var(--text-normal); font-weight: 600; }
+.cm-header-3, h3 { color: var(--text-muted); font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   3. ELEMENTI SPECIFICI (Link, Tag, Blocchi di codice)
+   -------------------------------------------------------------------------- */
+
+/* Link interni [[Nota]] */
+.cm-hmd-internal-link, a.internal-link {
+  color: var(--color-accent);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--color-accent);
+}
+
+/* Tag #esempio */
+.cm-hashtag, a.tag {
+  color: var(--color-accent);
+  background-color: rgba(180, 190, 254, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Blocchi di codice inline */
+code {
+  font-family: var(--font-monospace);
+  background-color: var(--background-secondary);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
