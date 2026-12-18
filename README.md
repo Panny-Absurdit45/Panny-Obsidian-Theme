@@ -26,9 +26,9 @@ a theme for **Obsidian** built around **panny absurdit45**'s color palette:
 
 use `> [!panny]`, `> [!banana]`, `> [!star]`, `> [!absurd]` o `> [!flower]` in your notes for funnier stuff
 
-## disclaimer:
+## ⚠️ disclaimer:
 
-the theme is still under development and will change over time
+the theme is still under development: it may have errors and will change over time
 
 ---
 
