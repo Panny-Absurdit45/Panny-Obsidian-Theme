@@ -1,4 +1,5 @@
 # panny-obsidian-theme
+
 ![Banner](Banner_Panny_Absurdit45_Obsidian_Theme_1.png)
 > *a student of anything*
 
@@ -10,9 +11,9 @@ a theme for **Obsidian** built around **panny absurdit45**'s color palette:
 
 ## varianti incluse
 
-- **cosmic night** (`.theme-dark`): absurd blue sky, green headers and  footers, accent in banana yellow
+- **cosmic night** (`.theme-dark`): absurd blue sky, green headings and  footers, accent in banana yellow
 - **full brand** (`panny-dark-vivid` / `cssclasses: [panny-vivid]`): absurd blue sidebar, yellow active tab and black code blocks
-- **daylight cloud** (`.theme-light`): minimalist white page with a blue ribbon and a green state bar e barra di stato verde natura
+- **daylight cloud** (`.theme-light`): minimalistic white page with an absurd blue ribbon and a nature green state bar
 
 ## installazione rapida
 
