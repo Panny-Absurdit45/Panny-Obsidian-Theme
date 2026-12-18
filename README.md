@@ -60,4 +60,4 @@ this theme prefers **lexend** (ui/notes) and **jetbrains mono** (code) when inst
 
 ## license
 
-[MIT](./LICENSE) — © 2026 Panny Absurdit45 (https://main.pannyabsurdit45.workers.dev)
+[MIT](./LICENSE) — © 2026 Panny Absurdit45 | [Visit my Personal Website](https://main.pannyabsurdit45.workers.dev)
