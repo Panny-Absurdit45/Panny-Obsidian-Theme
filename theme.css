@@ -1,59 +1,69 @@
 /* =========================================================================
-   Panny Absurdit45 — Obsidian Theme v1.0.0
+   Panny Absurdit45 v1.0.0
    "a student of anything" · 45 + i = Absurditas
    Palette: Blu Assurdo #557AFF | Giallo Banana #FFE500 | Verde Natura #01BF43
+   Offline-safe: zero external network requests, zero remote CSS imports, zero forced overrides
+   Note: Lexend & JetBrains Mono are used only if installed locally; otherwise clean system fallbacks apply.
    ========================================================================= */
 
 /* @settings
-name: Panny Absurdit45 Theme Settings
+name: Panny Absurdit45 Settings
 id: panny-absurdit45-settings
 settings:
   - id: panny-info-header
     title: "panny absurdit45 — a student of anything"
-    description: "45 + i • Palette ufficiale: Blu Assurdo #557AFF, Giallo Banana #FFE500, Verde Natura #01BF43"
+    description: "45 + i • Palette: Blu Assurdo #557AFF, Giallo Banana #FFE500, Verde Natura #01BF43"
     type: heading
     level: 2
     collapsed: false
   - id: panny-dark-variant
-    title: Variante Dark Mode
-    description: "Scegli tra Cosmic Night (notte stellata riposante) e Full Brand (cielo blu + banane + terminale nero occhiali)"
+    title: Dark Mode Variant
+    description: "Switch between Cosmic Night (calm deep blue) and Full Brand (vivid blue sidebar + black code blocks)"
     type: class-select
     allowEmpty: false
     default: panny-dark-cosmic
     options:
-      - label: "Cosmic Night (Stelle & Spazio)"
+      - label: "Cosmic Night"
         value: panny-dark-cosmic
-      - label: "Full Brand (Cielo & Banane)"
+      - label: "Full Brand"
         value: panny-dark-vivid
   - id: panny-h1-pill
-    title: Titoli H1 in pill verde Panny
-    description: "Rende i titoli principali H1 simili al badge dell'hero del sito ufficiale"
+    title: Pill-style green H1 headings
+    description: "Wraps main H1 titles in a rounded Verde Natura badge"
     type: class-toggle
     default: false
   - id: panny-palette-heading
-    title: Palette Primaria
+    title: Semantic Palette Tokens
     type: heading
     level: 3
     collapsed: true
   - id: color-blue
-    title: Blu Assurdo
+    title: Blu Assurdo (--color-blue)
     type: variable-color
     format: hex
     default: '#557AFF'
   - id: color-yellow
-    title: Giallo Banana
+    title: Giallo Banana (--color-yellow)
     type: variable-color
     format: hex
     default: '#FFE500'
   - id: color-green
-    title: Verde Natura
+    title: Verde Natura (--color-green)
     type: variable-color
     format: hex
     default: '#01BF43'
 */
 
-.theme-dark, .panny-cosmic {
-  /* Palette base & ramp Obsidian */
+/* General non-color variables on body (Obsidian Theme Guidelines) */
+body {
+  --font-interface-theme: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-text-theme: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-monospace-theme: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --tag-border-width: 1px;
+  --tag-radius: 999px;
+}
+
+.theme-dark, .theme-dark.panny-dark-cosmic, .panny-cosmic {
   --color-base-00: #111937;
   --color-base-05: #0C1228;
   --color-base-10: #0C1228;
@@ -67,7 +77,6 @@ settings:
   --color-base-70: #CCD7F3;
   --color-base-100: #EDF2FF;
 
-  /* Colori semantici Panny */
   --color-red: #FF4D6A;
   --color-red-rgb: 255, 77, 106;
   --color-orange: #98D61A;
@@ -85,7 +94,6 @@ settings:
   --color-pink: #66CF27;
   --color-pink-rgb: 102, 207, 39;
 
-  /* Accent & Interazione */
   --accent-h: 54;
   --accent-s: 100%;
   --accent-l: 50%;
@@ -99,12 +107,6 @@ settings:
   --text-on-accent: #000000;
   --text-on-accent-inverted: #111937;
 
-  /* Font */
-  --font-interface-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-text-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
-
-  /* Superfici & Bordi */
   --background-primary: #111937;
   --background-primary-alt: #0C1228;
   --background-secondary: #0C1228;
@@ -119,7 +121,6 @@ settings:
   --background-modifier-success: rgba(1, 191, 67, 0.18);
   --background-modifier-cover: rgba(0, 0, 0, 0.56);
 
-  /* Testo */
   --text-normal: #EDF2FF;
   --text-muted: #9BAEE0;
   --text-faint: #5D73AD;
@@ -132,7 +133,6 @@ settings:
   --text-highlight-bg: rgba(255, 229, 0, 0.34);
   --text-highlight-bg-active: #FFE500;
 
-  /* Titlebar, Ribbon & Status Bar */
   --titlebar-background: #01BF43;
   --titlebar-background-focused: #01BF43;
   --titlebar-text-color: #02180A;
@@ -143,7 +143,6 @@ settings:
   --status-bar-text-color: #02180A;
   --status-bar-border-color: #000000;
 
-  /* File Explorer & Tabs */
   --nav-item-color: #DCE6FF;
   --nav-item-color-hover: #DCE6FF;
   --nav-item-color-active: #04091D;
@@ -157,7 +156,6 @@ settings:
   --tab-outline-color: #26387A;
   --tab-divider-color: #26387A;
 
-  /* Markdown Headings, Link, Tag & Code */
   --h1-color: #FFE500;
   --h2-color: #28E068;
   --h3-color: #00B4FF;
@@ -173,14 +171,12 @@ settings:
   --tag-background: rgba(255, 229, 0, 0.14);
   --tag-color: #FFE500;
   --tag-border-color: rgba(255, 229, 0, 0.45);
-  --tag-border-width: 1px;
-  --tag-radius: 999px;
   --blockquote-border-color: #01BF43;
   --blockquote-background-color: rgba(85, 122, 255, 0.12);
   --hr-color: #01BF43;
   --checkbox-color: #01BF43;
   --checkbox-color-hover: #66CF27;
-  --checkbox-marker-color: #000000;
+  --checkbox-marker-color: #02180A;
   --checkbox-border-color: #FFE500;
   --table-header-background: #1A2756;
   --table-header-color: #FFE500;
@@ -189,7 +185,6 @@ settings:
   --metadata-background: rgba(85, 122, 255, 0.11);
   --metadata-label-text-color: #9BAEE0;
 
-  /* Code Blocks & Syntax Tokens */
   --code-background: #050914;
   --code-normal: #EDF2FF;
   --code-comment: #7388C2;
@@ -203,7 +198,6 @@ settings:
   --code-tag: #FFE500;
   --code-value: #98D61A;
 
-  /* Graph View & Canvas */
   --graph-line: rgba(85, 122, 255, 0.42);
   --graph-node: #7A99FF;
   --graph-node-unresolved: #5D73AD;
@@ -219,23 +213,24 @@ settings:
   --canvas-color-5: 0, 180, 255;
   --canvas-color-6: 85, 122, 255;
 
-  /* Scrollbar */
   --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: rgba(85, 122, 255, 0.46);
   --scrollbar-active-thumb-bg: #FFE500;
 
-  /* Variabili custom interne Panny */
   --panny-tab-accent: #FFE500;
   --panny-ribbon-fg: #FFE500;
   --panny-ribbon-inactive: #6E84BD;
-  --panny-badge-bg: #FFE500;
-  --panny-badge-fg: #000000;
+  --panny-chrome-border: #000000;
+  --panny-on-green: #02180A;
+  --panny-mark-fg: #FFFFFF;
+  --panny-cta-bg: #FFE500;
+  --panny-cta-fg: #000000;
+  --panny-cta-hover: #66CF27;
   --panny-widget-bg: #1A2756;
   --panny-widget-border: #557AFF;
 }
 
 .theme-dark.panny-dark-vivid, .panny-vivid {
-  /* Palette base & ramp Obsidian */
   --color-base-00: #2B44A2;
   --color-base-05: #374FA6;
   --color-base-10: #557AFF;
@@ -249,7 +244,6 @@ settings:
   --color-base-70: #ECF0FF;
   --color-base-100: #FFFFFF;
 
-  /* Colori semantici Panny */
   --color-red: #FF4D6A;
   --color-red-rgb: 255, 77, 106;
   --color-orange: #98D61A;
@@ -267,7 +261,6 @@ settings:
   --color-pink: #66CF27;
   --color-pink-rgb: 102, 207, 39;
 
-  /* Accent & Interazione */
   --accent-h: 54;
   --accent-s: 100%;
   --accent-l: 50%;
@@ -277,21 +270,15 @@ settings:
   --interactive-accent: #FFE500;
   --interactive-accent-hover: #66CF27;
   --interactive-normal: #000000;
-  --interactive-hover: rgba(0,0,0,0.16);
+  --interactive-hover: rgba(0, 0, 0, 0.16);
   --text-on-accent: #000000;
   --text-on-accent-inverted: #2B44A2;
 
-  /* Font */
-  --font-interface-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-text-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
-
-  /* Superfici & Bordi */
   --background-primary: #2B44A2;
   --background-primary-alt: #374FA6;
   --background-secondary: #557AFF;
   --background-secondary-alt: #3C5BD0;
-  --background-modifier-hover: rgba(0,0,0,0.16);
+  --background-modifier-hover: rgba(0, 0, 0, 0.16);
   --background-modifier-active-hover: rgba(85, 122, 255, 0.28);
   --background-modifier-border: #01BF43;
   --background-modifier-border-hover: #557AFF;
@@ -301,7 +288,6 @@ settings:
   --background-modifier-success: rgba(1, 191, 67, 0.18);
   --background-modifier-cover: rgba(0, 0, 0, 0.56);
 
-  /* Testo */
   --text-normal: #FFFFFF;
   --text-muted: #CFD9FF;
   --text-faint: #96ACFF;
@@ -314,7 +300,6 @@ settings:
   --text-highlight-bg: #FFE500;
   --text-highlight-bg-active: #FFE500;
 
-  /* Titlebar, Ribbon & Status Bar */
   --titlebar-background: #01BF43;
   --titlebar-background-focused: #01BF43;
   --titlebar-text-color: #02180A;
@@ -325,11 +310,10 @@ settings:
   --status-bar-text-color: #02180A;
   --status-bar-border-color: #000000;
 
-  /* File Explorer & Tabs */
   --nav-item-color: #04091D;
   --nav-item-color-hover: #04091D;
   --nav-item-color-active: #000000;
-  --nav-item-background-hover: rgba(0,0,0,0.16);
+  --nav-item-background-hover: rgba(0, 0, 0, 0.16);
   --nav-item-background-active: #FFE500;
   --nav-collapse-icon-color: #08174F;
   --tab-background-active: #FFE500;
@@ -339,7 +323,6 @@ settings:
   --tab-outline-color: #01BF43;
   --tab-divider-color: #01BF43;
 
-  /* Markdown Headings, Link, Tag & Code */
   --h1-color: #FFE500;
   --h2-color: #58FF91;
   --h3-color: #6CE0FF;
@@ -355,8 +338,6 @@ settings:
   --tag-background: #FFE500;
   --tag-color: #000000;
   --tag-border-color: #000000;
-  --tag-border-width: 1px;
-  --tag-radius: 999px;
   --blockquote-border-color: #FFE500;
   --blockquote-background-color: rgba(0, 0, 0, 0.28);
   --hr-color: #01BF43;
@@ -365,13 +346,12 @@ settings:
   --checkbox-marker-color: #000000;
   --checkbox-border-color: #FFE500;
   --table-header-background: #01BF43;
-  --table-header-color: #000000;
-  --table-row-alt-background: rgba(255,255,255,0.08);
+  --table-header-color: #02180A;
+  --table-row-alt-background: rgba(255, 255, 255, 0.08);
   --table-border-color: #01BF43;
-  --metadata-background: rgba(0,0,0,0.28);
+  --metadata-background: rgba(0, 0, 0, 0.28);
   --metadata-label-text-color: #CFD9FF;
 
-  /* Code Blocks & Syntax Tokens */
   --code-background: #000000;
   --code-normal: #FFFFFF;
   --code-comment: #8FA5FF;
@@ -385,7 +365,6 @@ settings:
   --code-tag: #FFE500;
   --code-value: #98D61A;
 
-  /* Graph View & Canvas */
   --graph-line: rgba(85, 122, 255, 0.58);
   --graph-node: #557AFF;
   --graph-node-unresolved: #6B82D4;
@@ -401,23 +380,24 @@ settings:
   --canvas-color-5: 0, 180, 255;
   --canvas-color-6: 85, 122, 255;
 
-  /* Scrollbar */
   --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: rgba(255, 229, 0, 0.62);
   --scrollbar-active-thumb-bg: #FFE500;
 
-  /* Variabili custom interne Panny */
   --panny-tab-accent: #01BF43;
   --panny-ribbon-fg: #FFE500;
   --panny-ribbon-inactive: #97ADFF;
-  --panny-badge-bg: #FFE500;
-  --panny-badge-fg: #000000;
+  --panny-chrome-border: #000000;
+  --panny-on-green: #02180A;
+  --panny-mark-fg: #000000;
+  --panny-cta-bg: #FFE500;
+  --panny-cta-fg: #000000;
+  --panny-cta-hover: #66CF27;
   --panny-widget-bg: #000000;
   --panny-widget-border: #FFE500;
 }
 
 .theme-light, .panny-daylight {
-  /* Palette base & ramp Obsidian */
   --color-base-00: #F6F8FF;
   --color-base-05: #EDF1FF;
   --color-base-10: #E9EEFF;
@@ -431,7 +411,6 @@ settings:
   --color-base-70: #232F52;
   --color-base-100: #0B1126;
 
-  /* Colori semantici Panny */
   --color-red: #C81E3A;
   --color-red-rgb: 200, 30, 58;
   --color-orange: #98D61A;
@@ -449,7 +428,6 @@ settings:
   --color-pink: #66CF27;
   --color-pink-rgb: 102, 207, 39;
 
-  /* Accent & Interazione */
   --accent-h: 227;
   --accent-s: 100%;
   --accent-l: 67%;
@@ -463,12 +441,6 @@ settings:
   --text-on-accent: #04091D;
   --text-on-accent-inverted: #F6F8FF;
 
-  /* Font */
-  --font-interface-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-text-theme: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
-
-  /* Superfici & Bordi */
   --background-primary: #F6F8FF;
   --background-primary-alt: #EDF1FF;
   --background-secondary: #E9EEFF;
@@ -483,7 +455,6 @@ settings:
   --background-modifier-success: rgba(1, 191, 67, 0.18);
   --background-modifier-cover: rgba(0, 0, 0, 0.56);
 
-  /* Testo */
   --text-normal: #0B1126;
   --text-muted: #465B94;
   --text-faint: #7286BA;
@@ -496,7 +467,6 @@ settings:
   --text-highlight-bg: rgba(255, 229, 0, 0.62);
   --text-highlight-bg-active: #FFE500;
 
-  /* Titlebar, Ribbon & Status Bar */
   --titlebar-background: #01BF43;
   --titlebar-background-focused: #01BF43;
   --titlebar-text-color: #02180A;
@@ -507,7 +477,6 @@ settings:
   --status-bar-text-color: #02180A;
   --status-bar-border-color: #000000;
 
-  /* File Explorer & Tabs */
   --nav-item-color: #0B1126;
   --nav-item-color-hover: #0B1126;
   --nav-item-color-active: #04091D;
@@ -521,7 +490,6 @@ settings:
   --tab-outline-color: #B4C4FF;
   --tab-divider-color: #B4C4FF;
 
-  /* Markdown Headings, Link, Tag & Code */
   --h1-color: #3656CA;
   --h2-color: #01862F;
   --h3-color: #006899;
@@ -537,14 +505,12 @@ settings:
   --tag-background: rgba(255, 229, 0, 0.42);
   --tag-color: #2E2400;
   --tag-border-color: #A68600;
-  --tag-border-width: 1px;
-  --tag-radius: 999px;
   --blockquote-border-color: #01BF43;
   --blockquote-background-color: rgba(85, 122, 255, 0.08);
   --hr-color: #01BF43;
   --checkbox-color: #01BF43;
   --checkbox-color-hover: #66CF27;
-  --checkbox-marker-color: #000000;
+  --checkbox-marker-color: #02180A;
   --checkbox-border-color: #557AFF;
   --table-header-background: #E9EEFF;
   --table-header-color: #3656CA;
@@ -553,7 +519,6 @@ settings:
   --metadata-background: rgba(85, 122, 255, 0.07);
   --metadata-label-text-color: #465B94;
 
-  /* Code Blocks & Syntax Tokens */
   --code-background: #0B1126;
   --code-normal: #EDF2FF;
   --code-comment: #7A90C9;
@@ -567,7 +532,6 @@ settings:
   --code-tag: #FFE500;
   --code-value: #98D61A;
 
-  /* Graph View & Canvas */
   --graph-line: rgba(85, 122, 255, 0.36);
   --graph-node: #557AFF;
   --graph-node-unresolved: #8EA0CE;
@@ -583,30 +547,31 @@ settings:
   --canvas-color-5: 0, 180, 255;
   --canvas-color-6: 85, 122, 255;
 
-  /* Scrollbar */
   --scrollbar-bg: transparent;
   --scrollbar-thumb-bg: rgba(85, 122, 255, 0.4);
   --scrollbar-active-thumb-bg: #557AFF;
 
-  /* Variabili custom interne Panny */
   --panny-tab-accent: #557AFF;
   --panny-ribbon-fg: #FFE500;
   --panny-ribbon-inactive: #E8EEFF;
-  --panny-badge-bg: #FFE500;
-  --panny-badge-fg: #000000;
+  --panny-chrome-border: #000000;
+  --panny-on-green: #02180A;
+  --panny-mark-fg: #000000;
+  --panny-cta-bg: #FFE500;
+  --panny-cta-fg: #000000;
+  --panny-cta-hover: #66CF27;
   --panny-widget-bg: #FFFFFF;
   --panny-widget-border: #557AFF;
 }
 
 /* =========================================================================
-   REGOLE COMPONENTI OBSIDIAN — PANNY ABSURDIT45
+   COMPONENT RULES — VARIABLE-DRIVEN, LOW SPECIFICITY, NO FORCED OVERRIDES
    ========================================================================= */
 
-/* Window Frame & Titlebar */
 .titlebar {
   background-color: var(--titlebar-background);
   color: var(--titlebar-text-color);
-  border-bottom: 1.5px solid #000000;
+  border-bottom: 1.5px solid var(--panny-chrome-border);
 }
 .titlebar-button {
   color: var(--titlebar-text-color);
@@ -615,7 +580,6 @@ settings:
   background-color: rgba(0, 0, 0, 0.14);
 }
 
-/* Left Ribbon */
 .workspace-ribbon {
   background-color: var(--ribbon-background);
   border-right: 1px solid var(--background-modifier-border);
@@ -627,52 +591,50 @@ settings:
 .side-dock-ribbon-action:hover,
 .side-dock-ribbon-action.is-active {
   color: var(--panny-ribbon-fg);
-  background-color: rgba(255, 229, 0, 0.14);
+  background-color: rgba(var(--color-yellow-rgb), 0.14);
 }
 
-/* Active Tabs con bordo superiore giallo banana / accento */
 .workspace-tab-header.is-active {
   border-top: 2.5px solid var(--panny-tab-accent);
   font-weight: 700;
 }
 
-/* Status Bar verde natura */
 .status-bar {
   background-color: var(--status-bar-background);
   color: var(--status-bar-text-color);
-  border-top: 1.5px solid #000000;
+  border-top: 1.5px solid var(--panny-chrome-border);
   font-weight: 600;
 }
 .status-bar-item:hover {
   background-color: rgba(0, 0, 0, 0.12);
 }
 
-/* Headings & Divisori */
-.markdown-rendered h1, .HyperMD-header-1 {
+.markdown-rendered h1,
+.HyperMD-header-1 {
   font-weight: 800;
   letter-spacing: -0.025em;
 }
 .panny-h1-pill .markdown-rendered h1,
 .panny-h1-pill .HyperMD-header-1 {
   display: inline-block;
-  background-color: #01BF43;
-  color: #02180A;
+  background-color: var(--color-green);
+  color: var(--panny-on-green);
   padding: 4px 16px;
   border-radius: 999px;
-  border: 2px solid #000000;
+  border: 2px solid var(--panny-chrome-border);
 }
-.markdown-rendered h2, .HyperMD-header-2 {
+.markdown-rendered h2,
+.HyperMD-header-2 {
   border-bottom: 1.5px solid var(--background-modifier-border);
   padding-bottom: 4px;
 }
 .markdown-rendered hr {
   border: none;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #01BF43, #FFE500, #557AFF, transparent);
+  background: linear-gradient(90deg, transparent, var(--color-green), var(--color-yellow), var(--color-blue), transparent);
   opacity: 0.85;
 }
 
-/* YAML Properties Card */
 .metadata-container {
   background-color: var(--metadata-background);
   border: 1px solid var(--background-modifier-border);
@@ -680,7 +642,6 @@ settings:
   padding: 10px 12px;
 }
 
-/* Blockquote & Highlight */
 .markdown-rendered blockquote {
   border-left: 4px solid var(--blockquote-border-color);
   background-color: var(--blockquote-background-color);
@@ -690,55 +651,54 @@ settings:
 .markdown-rendered mark,
 .cm-s-obsidian span.cm-highlight {
   background-color: var(--text-highlight-bg);
-  color: #000000;
+  color: var(--panny-mark-fg);
   border-radius: 4px;
   padding: 0 4px;
 }
 
-/* Tag a pill */
-a.tag, .cm-hashtag {
+a.tag,
+.cm-hashtag {
   border-radius: 999px;
   font-weight: 700;
 }
 
-/* Code Blocks */
 .markdown-rendered pre {
   background-color: var(--code-background);
   border: 1.5px solid var(--background-modifier-border);
   border-radius: 10px;
 }
 
-/* Callout standard + Callout custom Panny */
 .callout {
   border-radius: 10px;
   border-left-width: 5px;
 }
 .callout[data-callout="panny"],
 .callout[data-callout="nature"] {
-  --callout-color: 1, 191, 67;
+  --callout-color: var(--color-green-rgb);
 }
 .callout[data-callout="banana"],
 .callout[data-callout="absurd"] {
-  --callout-color: 255, 229, 0;
+  --callout-color: var(--color-yellow-rgb);
 }
 .callout[data-callout="star"],
 .callout[data-callout="cosmos"] {
-  --callout-color: 85, 122, 255;
+  --callout-color: var(--color-blue-rgb);
 }
 .callout[data-callout="flower"],
 .callout[data-callout="chill"] {
-  --callout-color: 102, 207, 39;
+  --callout-color: var(--color-pink-rgb);
 }
 .callout[data-callout="info"] {
-  --callout-color: 0, 180, 255;
+  --callout-color: var(--color-cyan-rgb);
 }
 .callout[data-callout="danger"],
 .callout[data-callout="error"] {
-  --callout-color: 255, 77, 106;
+  --callout-color: var(--color-red-rgb);
 }
 
-/* Modali, Quick Switcher, Notice & Pulsanti */
-.modal, .prompt, .popover.hover-popover {
+.modal,
+.prompt,
+.popover.hover-popover {
   background-color: var(--panny-widget-bg);
   border: 2px solid var(--panny-widget-border);
   border-radius: 12px;
@@ -752,18 +712,18 @@ a.tag, .cm-hashtag {
 .notice {
   background-color: var(--panny-widget-bg);
   color: var(--text-normal);
-  border: 2px solid #FFE500;
+  border: 2px solid var(--color-yellow);
   border-radius: 10px;
   font-weight: 600;
 }
 button.mod-cta {
-  background-color: #FFE500;
-  color: #000000;
-  border: 2px solid #000000;
+  background-color: var(--panny-cta-bg);
+  color: var(--panny-cta-fg);
+  border: 2px solid var(--panny-chrome-border);
   border-radius: 999px;
   font-weight: 800;
 }
 button.mod-cta:hover {
-  background-color: #66CF27;
-  color: #000000;
+  background-color: var(--panny-cta-hover);
+  color: var(--panny-on-green);
 }

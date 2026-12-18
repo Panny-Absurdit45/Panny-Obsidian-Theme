@@ -1,8 +1,10 @@
-/* panny-snippets.css — Extra opzionali per <Vault>/.obsidian/snippets/
-   Usa nel frontmatter YAML della nota:
+/* panny-snippets.css — Optional extra snippet for <Vault>/.obsidian/snippets/
+   Note: NOT required as a GitHub release asset for Obsidian Community Themes.
+   Frontmatter examples:
      cssclasses: [panny-banner]
+     cssclasses: [panny-stars]
      cssclasses: [panny-h1-pill]
-     cssclasses: [panny-vivid]  (o panny-cosmic / panny-daylight)
+     cssclasses: [panny-vivid]  (or panny-cosmic / panny-daylight)
 */
 
 .panny-banner .view-content::before {
@@ -13,7 +15,6 @@
   background: linear-gradient(90deg, #557AFF 0%, #FFE500 33%, #01BF43 66%, #66CF27 85%, #98D61A 100%);
 }
 
-/* Sfondo sottile cosmico/stellato per note con cssclasses: [panny-stars] */
 .panny-stars .markdown-preview-view {
   background-image:
     radial-gradient(circle at 12% 18%, rgba(255, 229, 0, 0.22) 1.5px, transparent 1.6px),
@@ -22,7 +23,6 @@
     radial-gradient(circle at 88% 82%, rgba(255, 229, 0, 0.18) 1.3px, transparent 1.4px);
 }
 
-/* Callout personalizzato banana minimal */
 .callout[data-callout="banana"] .callout-icon svg {
   color: #FFE500;
 }

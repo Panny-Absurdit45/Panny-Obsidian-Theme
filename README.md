@@ -1,35 +1,63 @@
-# panny-obsidian-theme
+# panny absurdit45
 
-![Banner](Banner_Panny_Absurdit45_Obsidian_Theme_1.png)
+![Panny Absurdit45 banner](./Banner_Panny_Absurdit45_Obsidian_Theme_1.png)
+
 > *a student of anything*
 
-a theme for **Obsidian** built around **panny absurdit45**'s color palette:
+an obsidian theme built with the palette from my site and socials — blue sky, yellow bananas, and green moss. supports both **dark** and **light** modes, graph view, canvas, yaml properties, custom callouts, and obsidian mobile native interface.
 
-- **absurd blue**: `#557AFF`
-- **banana yellow**: `#FFE500`
-- **nature green**: `#01BF43`
+no external network calls, no remote css imports, and no forced overrides.
 
-## varianti incluse
+## variants
 
-- **cosmic night** (`.theme-dark`): absurd blue sky, green headings and  footers, accent in banana yellow
-- **full brand** (`panny-dark-vivid` / `cssclasses: [panny-vivid]`): absurd blue sidebar, yellow active tab and black code blocks
-- **daylight cloud** (`.theme-light`): minimalistic white page with an absurd blue ribbon and a nature green state bar
+| variant | mode | vibe |
+| --- | --- | --- |
+| **cosmic night** | dark (default) | deep cosmic blue background, green header & status bar, yellow accents and tags. |
+| **full brand** | dark (style settings / `panny-vivid`) | vivid brand blue sidebar, yellow active tabs, and sunglasses-black code blocks. |
+| **daylight cloud** | light (default) | soft cloud canvas, brand blue ribbon, and green chrome. |
 
-## installazione rapida
+## palette
 
-1. create the folder `<YourVault>/.obsidian/themes/Panny Absurdit45 Obsidian Theme/`
-2. copy-paste `theme.css` and `manifest.json`
-3. in obsidian, go to **settings → appearance → themes** and choose **Panny Absurdit45 Obsidian Theme**
-4. *(optional)* install the plugin **style settings** to rapidly change to **full brand** and activate h1 green titles
+| name | hex | used for |
+| --- | --- | --- |
+| **blu assurdo** | `#557AFF` | sky, cosmic accents, active nav, keywords, links |
+| **giallo banana** | `#FFE500` | accents, active tabs, h1, tags, highlights |
+| **verde natura** | `#01BF43` | titlebar, status bar, borders, strings, checkboxes |
+| **verde collina** | `#66CF27` | hover states, h4, secondary green accents |
+| **lime collina** | `#98D61A` | numbers, constants, h5 |
+| **azzurro cielo** | `#00B4FF` | functions, links, info callouts, h3 |
 
-## callout extra
+## install
 
-use `> [!panny]`, `> [!banana]`, `> [!star]`, `> [!absurd]` o `> [!flower]` in your notes for funnier stuff
+### from obsidian community themes
 
-## ⚠️ disclaimer:
+1. open **settings → appearance → themes → manage**.
+2. search for **Panny Absurdit45** and select **install and use**.
+3. toggle **base color scheme** between *dark* (cosmic night) and *light* (daylight cloud).
 
-the theme is still under development: it may have errors and will change over time
+### manual install
 
----
+1. create `<your-vault>/.obsidian/themes/Panny Absurdit45/`.
+2. copy `manifest.json` and `theme.css` from the latest github release into that folder.
+3. restart obsidian and select **Panny Absurdit45** in **settings → appearance → themes**.
 
-[<img src="Panny_Website_Button.svg" height="45" align="absmiddle" alt="👤 My Website" />](https://main.pannyabsurdit45.workers.dev/)
+## customization (optional)
+
+- install the **style settings** community plugin to toggle between **cosmic night** and **full brand**, enable green pill h1 headings, or tweak the semantic palette tokens.
+- or add `cssclasses: [panny-vivid]`, `cssclasses: [panny-cosmic]`, `cssclasses: [panny-daylight]`, or `cssclasses: [panny-h1-pill]` to any note frontmatter.
+- `panny-snippets.css` in this repo is an optional user snippet for `.obsidian/snippets/` (`panny-banner` and `panny-stars`).
+
+## custom callouts
+
+- `> [!panny]` / `> [!nature]` — verde natura
+- `> [!banana]` / `> [!absurd]` — giallo banana
+- `> [!star]` / `> [!cosmos]` — blu assurdo
+- `> [!flower]` / `> [!chill]` — verde collina
+
+## fonts
+
+this theme prefers **lexend** (ui/notes) and **jetbrains mono** (code) when installed locally on your device, with clean system fallbacks so it stays 100% offline.
+
+## license
+
+[MIT](./LICENSE) — © 2026 Panny Absurdit45 (https://main.pannyabsurdit45.workers.dev)

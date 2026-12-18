@@ -1,0 +1,12 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# Local Obsidian test vault config
+.obsidian/
+node_modules/
